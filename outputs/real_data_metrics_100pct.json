@@ -1,0 +1,759 @@
+{
+  "study_type": "real household load/PV background with synthetic injected events",
+  "dataset": {
+    "name": "StoreNet Comprehensive Dataset on Electrical Load Profiles for Energy Community in Ireland",
+    "collection_doi": "10.6084/m9.figshare.c.6829134.v1",
+    "license": "CC0",
+    "source": "20 real households, 1-minute power traces and 1-minute local weather, 2020",
+    "weather_summary": {
+      "source_file": "data/raw/storenet/weather/weather.csv",
+      "rows": 527040,
+      "first_timestamp": "01/01/2020 00:00",
+      "last_timestamp": "31/12/2020 23:59"
+    },
+    "households": [
+      {
+        "household": "H1",
+        "source_file": "data/raw/storenet/power/H1_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 525084,
+        "valid_net_load_fraction": 0.9962887067395264,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 30.0,
+        "consumption_p95_w": 2495.0,
+        "pv_p95_w": 1426.0
+      },
+      {
+        "household": "H2",
+        "source_file": "data/raw/storenet/power/H2_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 525695,
+        "valid_net_load_fraction": 0.9974480115361263,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 240.0,
+        "consumption_p95_w": 2833.0,
+        "pv_p95_w": 1292.0
+      },
+      {
+        "household": "H3",
+        "source_file": "data/raw/storenet/power/H3_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 525944,
+        "valid_net_load_fraction": 0.9979204614450516,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 284.0,
+        "consumption_p95_w": 3052.0,
+        "pv_p95_w": 1340.0
+      },
+      {
+        "household": "H4",
+        "source_file": "data/raw/storenet/power/H4_W.csv",
+        "rows_in_file": 526980,
+        "unique_timestamps": 526980,
+        "missing_minutes": 60,
+        "valid_net_load_minutes": 524471,
+        "valid_net_load_fraction": 0.9951256071645416,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 309.0,
+        "consumption_p95_w": 3473.0,
+        "pv_p95_w": 1200.0
+      },
+      {
+        "household": "H5",
+        "source_file": "data/raw/storenet/power/H5_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 525061,
+        "valid_net_load_fraction": 0.9962450667880995,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 185.0,
+        "consumption_p95_w": 882.0,
+        "pv_p95_w": 1187.0
+      },
+      {
+        "household": "H6",
+        "source_file": "data/raw/storenet/power/H6_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 522105,
+        "valid_net_load_fraction": 0.9906363843351548,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 395.0,
+        "consumption_p95_w": 2792.0,
+        "pv_p95_w": 0.0
+      },
+      {
+        "household": "H7",
+        "source_file": "data/raw/storenet/power/H7_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 525112,
+        "valid_net_load_fraction": 0.9963418336369156,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 333.0,
+        "consumption_p95_w": 2941.0,
+        "pv_p95_w": 1261.0
+      },
+      {
+        "household": "H8",
+        "source_file": "data/raw/storenet/power/H8_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 524008,
+        "valid_net_load_fraction": 0.9942471159684274,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 294.0,
+        "consumption_p95_w": 3551.0,
+        "pv_p95_w": 0.0
+      },
+      {
+        "household": "H9",
+        "source_file": "data/raw/storenet/power/H9_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 524841,
+        "valid_net_load_fraction": 0.995827641165756,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 246.0,
+        "consumption_p95_w": 1472.0,
+        "pv_p95_w": 0.0
+      },
+      {
+        "household": "H10",
+        "source_file": "data/raw/storenet/power/H10_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 524723,
+        "valid_net_load_fraction": 0.9956037492410443,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 486.0,
+        "consumption_p95_w": 3265.0,
+        "pv_p95_w": 1367.0
+      },
+      {
+        "household": "H11",
+        "source_file": "data/raw/storenet/power/H11_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 523784,
+        "valid_net_load_fraction": 0.9938221007893139,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 282.0,
+        "consumption_p95_w": 2919.0,
+        "pv_p95_w": 1226.0
+      },
+      {
+        "household": "H12",
+        "source_file": "data/raw/storenet/power/H12_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 522578,
+        "valid_net_load_fraction": 0.9915338494231937,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 229.0,
+        "consumption_p95_w": 1076.149999999965,
+        "pv_p95_w": 0.0
+      },
+      {
+        "household": "H13",
+        "source_file": "data/raw/storenet/power/H13_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 523555,
+        "valid_net_load_fraction": 0.993387598664238,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 171.0,
+        "consumption_p95_w": 1323.0,
+        "pv_p95_w": 1284.0
+      },
+      {
+        "household": "H14",
+        "source_file": "data/raw/storenet/power/H14_W.csv",
+        "rows_in_file": 498180,
+        "unique_timestamps": 498180,
+        "missing_minutes": 28860,
+        "valid_net_load_minutes": 486211,
+        "valid_net_load_fraction": 0.922531496660595,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 313.0,
+        "consumption_p95_w": 2411.0,
+        "pv_p95_w": 0.0
+      },
+      {
+        "household": "H15",
+        "source_file": "data/raw/storenet/power/H15_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 524956,
+        "valid_net_load_fraction": 0.9960458409228901,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 348.0,
+        "consumption_p95_w": 2559.25,
+        "pv_p95_w": 0.0
+      },
+      {
+        "household": "H16",
+        "source_file": "data/raw/storenet/power/H16_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 508138,
+        "valid_net_load_fraction": 0.9641355494839101,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 558.0,
+        "consumption_p95_w": 1509.0,
+        "pv_p95_w": 0.0
+      },
+      {
+        "household": "H17",
+        "source_file": "data/raw/storenet/power/H17_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 524789,
+        "valid_net_load_fraction": 0.9957289769277474,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 91.0,
+        "consumption_p95_w": 1046.0,
+        "pv_p95_w": 1407.0
+      },
+      {
+        "household": "H18",
+        "source_file": "data/raw/storenet/power/H18_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 524548,
+        "valid_net_load_fraction": 0.9952717061323618,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 368.0,
+        "consumption_p95_w": 2489.0,
+        "pv_p95_w": 0.0
+      },
+      {
+        "household": "H19",
+        "source_file": "data/raw/storenet/power/H19_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 524129,
+        "valid_net_load_fraction": 0.9944767000607164,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 307.0,
+        "consumption_p95_w": 2381.0,
+        "pv_p95_w": 0.0
+      },
+      {
+        "household": "H20",
+        "source_file": "data/raw/storenet/power/H20_W.csv",
+        "rows_in_file": 527040,
+        "unique_timestamps": 527040,
+        "missing_minutes": 0,
+        "valid_net_load_minutes": 524903,
+        "valid_net_load_fraction": 0.9959452792956891,
+        "timestamps_outside_2020_window": 0,
+        "consumption_median_w": 162.0,
+        "consumption_p95_w": 1860.0,
+        "pv_p95_w": 0.0
+      }
+    ],
+    "household_count": 20,
+    "nominal_days": 366,
+    "minute_resolution": true,
+    "net_load_definition": "Consumption + battery charge - battery discharge - PV production (W)"
+  },
+  "protocol": {
+    "baseline_forecast": "past-only median at the same within-day minute from the previous four same-weekday observations",
+    "baseline_history_days": [
+      7,
+      14,
+      21,
+      28
+    ],
+    "detector_rolling_window_minutes": 60,
+    "calibration_split_day_index": 219,
+    "training_fraction": 0.6,
+    "target_calibration_false_alarm_rate": 0.0005,
+    "attack_placement_seeds": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "attacks_per_household_per_seed": 3,
+    "attack_event_count_per_seed": 60,
+    "attack_duration_minutes": 30,
+    "attack_magnitude": "100% of measured consumption during the event; positive and negative steps and a linear increase ramp",
+    "attack_fraction": 1.0,
+    "attack_labels": "generated by this experiment, not observed in the dataset",
+    "methods": [
+      "rolling_median_mad",
+      "rolling_mean_std",
+      "fixed_residual_threshold"
+    ],
+    "threshold_calibration": "per-household 99.95th percentile of each method's training residual score"
+  },
+  "method_comparison": {
+    "rolling_median_mad": {
+      "metrics_across_attack_placements": {
+        "precision": {
+          "mean": 0.0001827735987566217,
+          "sample_standard_deviation": 0.000250273068274786,
+          "minimum": 0.0,
+          "maximum": 0.0004570383912248629
+        },
+        "recall": {
+          "mean": 0.0002224696857213561,
+          "sample_standard_deviation": 0.000304629477178623,
+          "minimum": 0.0,
+          "maximum": 0.0005567928730512249
+        },
+        "f1_score": {
+          "mean": 0.00020067731425141172,
+          "sample_standard_deviation": 0.00027478876190789776,
+          "minimum": 0.0,
+          "maximum": 0.0005018820577164367
+        },
+        "false_alarm_rate": {
+          "mean": 0.00020749593191879602,
+          "sample_standard_deviation": 2.0570536124616777e-07,
+          "minimum": 0.00020713536253242953,
+          "maximum": 0.00020760983015466364
+        },
+        "event_detection_rate": {
+          "mean": 0.006666666666666666,
+          "sample_standard_deviation": 0.009128709291752768,
+          "minimum": 0.0,
+          "maximum": 0.016666666666666666
+        },
+        "mean_detection_delay_minutes": {
+          "mean": 1.0,
+          "sample_standard_deviation": 1.4142135623730951,
+          "minimum": 0.0,
+          "maximum": 2.0
+        }
+      },
+      "event_type_summary": {
+        "sudden_load_increase": {
+          "detected": 1,
+          "total": 100,
+          "detection_rate": 0.01,
+          "mean_delay_when_detected_minutes": 0.0
+        },
+        "sudden_load_decrease": {
+          "detected": 1,
+          "total": 100,
+          "detection_rate": 0.01,
+          "mean_delay_when_detected_minutes": 2.0
+        },
+        "gradual_load_increase": {
+          "detected": 0,
+          "total": 100,
+          "detection_rate": 0.0,
+          "mean_delay_when_detected_minutes": null
+        }
+      },
+      "clean_holdout_false_alarm_rate_across_homes": {
+        "mean": 0.0005214913233963377,
+        "sample_standard_deviation": 0.000491741597680278
+      },
+      "calibrated_threshold_across_homes": {
+        "mean": 500.28773932322736,
+        "sample_standard_deviation": 375.3814426257456
+      }
+    },
+    "rolling_mean_std": {
+      "metrics_across_attack_placements": {
+        "precision": {
+          "mean": 0.0010043584120523702,
+          "sample_standard_deviation": 0.000989113926857909,
+          "minimum": 0.0,
+          "maximum": 0.002281021897810219
+        },
+        "recall": {
+          "mean": 0.0012241394105279942,
+          "sample_standard_deviation": 0.0012067984813950124,
+          "minimum": 0.0,
+          "maximum": 0.0027839643652561247
+        },
+        "f1_score": {
+          "mean": 0.0011034105829782373,
+          "sample_standard_deviation": 0.001087166241789994,
+          "minimum": 0.0,
+          "maximum": 0.0025075225677031092
+        },
+        "false_alarm_rate": {
+          "mean": 0.00020747695478263943,
+          "sample_standard_deviation": 1.081664342916212e-07,
+          "minimum": 0.00020732517316633455,
+          "maximum": 0.00020760977105709145
+        },
+        "event_detection_rate": {
+          "mean": 0.03666666666666667,
+          "sample_standard_deviation": 0.03613247231446466,
+          "minimum": 0.0,
+          "maximum": 0.08333333333333333
+        },
+        "mean_detection_delay_minutes": {
+          "mean": 1.6875,
+          "sample_standard_deviation": 2.7490528672011143,
+          "minimum": 0.0,
+          "maximum": 5.75
+        }
+      },
+      "event_type_summary": {
+        "sudden_load_increase": {
+          "detected": 3,
+          "total": 100,
+          "detection_rate": 0.03,
+          "mean_delay_when_detected_minutes": 1.3333333333333333
+        },
+        "sudden_load_decrease": {
+          "detected": 7,
+          "total": 100,
+          "detection_rate": 0.07,
+          "mean_delay_when_detected_minutes": 1.0
+        },
+        "gradual_load_increase": {
+          "detected": 1,
+          "total": 100,
+          "detection_rate": 0.01,
+          "mean_delay_when_detected_minutes": 17.0
+        }
+      },
+      "clean_holdout_false_alarm_rate_across_homes": {
+        "mean": 0.0005261854312421145,
+        "sample_standard_deviation": 0.00013418844638874602
+      },
+      "calibrated_threshold_across_homes": {
+        "mean": 38.20346211728524,
+        "sample_standard_deviation": 14.239703563638415
+      }
+    },
+    "fixed_residual_threshold": {
+      "metrics_across_attack_placements": {
+        "precision": {
+          "mean": 0.007173988218026004,
+          "sample_standard_deviation": 0.003956111601324493,
+          "minimum": 0.0007380073800738007,
+          "maximum": 0.010237659963436929
+        },
+        "recall": {
+          "mean": 0.010901194588463912,
+          "sample_standard_deviation": 0.00602160426768181,
+          "minimum": 0.0011111111111111111,
+          "maximum": 0.01557285873192436
+        },
+        "f1_score": {
+          "mean": 0.008653299160850784,
+          "sample_standard_deviation": 0.004775075829713801,
+          "minimum": 0.0008869179600886918,
+          "maximum": 0.012351124834583149
+        },
+        "false_alarm_rate": {
+          "mean": 0.0002569313537801942,
+          "sample_standard_deviation": 4.2409640935440607e-08,
+          "minimum": 0.00025685548913559163,
+          "maximum": 0.00025695037479836794
+        },
+        "event_detection_rate": {
+          "mean": 0.06,
+          "sample_standard_deviation": 0.02527625148017184,
+          "minimum": 0.03333333333333333,
+          "maximum": 0.1
+        },
+        "mean_detection_delay_minutes": {
+          "mean": 14.333333333333334,
+          "sample_standard_deviation": 1.8257418583505536,
+          "minimum": 11.333333333333334,
+          "maximum": 16.0
+        }
+      },
+      "event_type_summary": {
+        "sudden_load_increase": {
+          "detected": 12,
+          "total": 100,
+          "detection_rate": 0.12,
+          "mean_delay_when_detected_minutes": 13.166666666666666
+        },
+        "sudden_load_decrease": {
+          "detected": 0,
+          "total": 100,
+          "detection_rate": 0.0,
+          "mean_delay_when_detected_minutes": null
+        },
+        "gradual_load_increase": {
+          "detected": 6,
+          "total": 100,
+          "detection_rate": 0.06,
+          "mean_delay_when_detected_minutes": 17.333333333333332
+        }
+      },
+      "clean_holdout_false_alarm_rate_across_homes": {
+        "mean": 0.0006493842386852062,
+        "sample_standard_deviation": 0.0003132535007571573
+      },
+      "calibrated_threshold_across_homes": {
+        "mean": 6566.125,
+        "sample_standard_deviation": 2248.042112331482
+      }
+    }
+  },
+  "per_attack_placement_seed": [
+    {
+      "seed": 2026,
+      "methods": {
+        "rolling_median_mad": {
+          "true_positives": 1,
+          "false_positives": 2187,
+          "false_negatives": 1799,
+          "true_negatives": 10536813,
+          "precision": 0.0004570383912248629,
+          "recall": 0.0005555555555555556,
+          "f1_score": 0.0005015045135406219,
+          "false_alarm_rate": 0.00020751494449188727,
+          "events_detected": 1,
+          "events_total": 60,
+          "event_detection_rate": 0.016666666666666666,
+          "mean_detection_delay_minutes": 0.0
+        },
+        "rolling_mean_std": {
+          "true_positives": 1,
+          "false_positives": 2185,
+          "false_negatives": 1799,
+          "true_negatives": 10536815,
+          "precision": 0.0004574565416285453,
+          "recall": 0.0005555555555555556,
+          "f1_score": 0.0005017561465127949,
+          "false_alarm_rate": 0.00020732517316633455,
+          "events_detected": 1,
+          "events_total": 60,
+          "event_detection_rate": 0.016666666666666666,
+          "mean_detection_delay_minutes": 0.0
+        },
+        "fixed_residual_threshold": {
+          "true_positives": 2,
+          "false_positives": 2708,
+          "false_negatives": 1798,
+          "true_negatives": 10536292,
+          "precision": 0.0007380073800738007,
+          "recall": 0.0011111111111111111,
+          "f1_score": 0.0008869179600886918,
+          "false_alarm_rate": 0.00025695037479836794,
+          "events_detected": 2,
+          "events_total": 60,
+          "event_detection_rate": 0.03333333333333333,
+          "mean_detection_delay_minutes": 14.0
+        }
+      }
+    },
+    {
+      "seed": 2027,
+      "methods": {
+        "rolling_median_mad": {
+          "true_positives": 0,
+          "false_positives": 2183,
+          "false_negatives": 1798,
+          "true_negatives": 10536819,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "false_alarm_rate": 0.00020713536253242953,
+          "events_detected": 0,
+          "events_total": 60,
+          "event_detection_rate": 0.0,
+          "mean_detection_delay_minutes": null
+        },
+        "rolling_mean_std": {
+          "true_positives": 4,
+          "false_positives": 2186,
+          "false_negatives": 1794,
+          "true_negatives": 10536816,
+          "precision": 0.0018264840182648401,
+          "recall": 0.002224694104560623,
+          "f1_score": 0.0020060180541624875,
+          "false_alarm_rate": 0.0002074200194667389,
+          "events_detected": 4,
+          "events_total": 60,
+          "event_detection_rate": 0.06666666666666667,
+          "mean_detection_delay_minutes": 5.75
+        },
+        "fixed_residual_threshold": {
+          "true_positives": 28,
+          "false_positives": 2708,
+          "false_negatives": 1770,
+          "true_negatives": 10536294,
+          "precision": 0.01023391812865497,
+          "recall": 0.01557285873192436,
+          "f1_score": 0.012351124834583149,
+          "false_alarm_rate": 0.000256950326036564,
+          "events_detected": 6,
+          "events_total": 60,
+          "event_detection_rate": 0.1,
+          "mean_detection_delay_minutes": 15.0
+        }
+      }
+    },
+    {
+      "seed": 2028,
+      "methods": {
+        "rolling_median_mad": {
+          "true_positives": 0,
+          "false_positives": 2188,
+          "false_negatives": 1800,
+          "true_negatives": 10536812,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "false_alarm_rate": 0.00020760983015466364,
+          "events_detected": 0,
+          "events_total": 60,
+          "event_detection_rate": 0.0,
+          "mean_detection_delay_minutes": null
+        },
+        "rolling_mean_std": {
+          "true_positives": 0,
+          "false_positives": 2187,
+          "false_negatives": 1800,
+          "true_negatives": 10536813,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "false_alarm_rate": 0.00020751494449188727,
+          "events_detected": 0,
+          "events_total": 60,
+          "event_detection_rate": 0.0,
+          "mean_detection_delay_minutes": null
+        },
+        "fixed_residual_threshold": {
+          "true_positives": 28,
+          "false_positives": 2707,
+          "false_negatives": 1772,
+          "true_negatives": 10536293,
+          "precision": 0.010237659963436929,
+          "recall": 0.015555555555555555,
+          "f1_score": 0.012348401323042999,
+          "false_alarm_rate": 0.00025685548913559163,
+          "events_detected": 4,
+          "events_total": 60,
+          "event_detection_rate": 0.06666666666666667,
+          "mean_detection_delay_minutes": 16.0
+        }
+      }
+    },
+    {
+      "seed": 2029,
+      "methods": {
+        "rolling_median_mad": {
+          "true_positives": 1,
+          "false_positives": 2188,
+          "false_negatives": 1795,
+          "true_negatives": 10536816,
+          "precision": 0.00045682960255824577,
+          "recall": 0.0005567928730512249,
+          "f1_score": 0.0005018820577164367,
+          "false_alarm_rate": 0.0002076097513579082,
+          "events_detected": 1,
+          "events_total": 60,
+          "event_detection_rate": 0.016666666666666666,
+          "mean_detection_delay_minutes": 2.0
+        },
+        "rolling_mean_std": {
+          "true_positives": 5,
+          "false_positives": 2187,
+          "false_negatives": 1791,
+          "true_negatives": 10536817,
+          "precision": 0.002281021897810219,
+          "recall": 0.0027839643652561247,
+          "f1_score": 0.0025075225677031092,
+          "false_alarm_rate": 0.00020751486573114498,
+          "events_detected": 5,
+          "events_total": 60,
+          "event_detection_rate": 0.08333333333333333,
+          "mean_detection_delay_minutes": 1.0
+        },
+        "fixed_residual_threshold": {
+          "true_positives": 23,
+          "false_positives": 2708,
+          "false_negatives": 1773,
+          "true_negatives": 10536296,
+          "precision": 0.008421823507872574,
+          "recall": 0.012806236080178173,
+          "f1_score": 0.010161254694057873,
+          "false_alarm_rate": 0.00025695027727477853,
+          "events_detected": 3,
+          "events_total": 60,
+          "event_detection_rate": 0.05,
+          "mean_detection_delay_minutes": 15.333333333333334
+        }
+      }
+    },
+    {
+      "seed": 2030,
+      "methods": {
+        "rolling_median_mad": {
+          "true_positives": 0,
+          "false_positives": 2188,
+          "false_negatives": 1797,
+          "true_negatives": 10536815,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "false_alarm_rate": 0.00020760977105709145,
+          "events_detected": 0,
+          "events_total": 60,
+          "event_detection_rate": 0.0,
+          "mean_detection_delay_minutes": null
+        },
+        "rolling_mean_std": {
+          "true_positives": 1,
+          "false_positives": 2188,
+          "false_negatives": 1796,
+          "true_negatives": 10536815,
+          "precision": 0.00045682960255824577,
+          "recall": 0.0005564830272676684,
+          "f1_score": 0.0005017561465127947,
+          "false_alarm_rate": 0.00020760977105709145,
+          "events_detected": 1,
+          "events_total": 60,
+          "event_detection_rate": 0.016666666666666666,
+          "mean_detection_delay_minutes": 0.0
+        },
+        "fixed_residual_threshold": {
+          "true_positives": 17,
+          "false_positives": 2708,
+          "false_negatives": 1780,
+          "true_negatives": 10536295,
+          "precision": 0.006238532110091743,
+          "recall": 0.009460211463550361,
+          "f1_score": 0.007518796992481203,
+          "false_alarm_rate": 0.00025695030165566896,
+          "events_detected": 3,
+          "events_total": 60,
+          "event_detection_rate": 0.05,
+          "mean_detection_delay_minutes": 11.333333333333334
+        }
+      }
+    }
+  ],
+  "event_results_csv": "outputs/real_data_event_results_100pct.csv",
+  "figure": "outputs/real_data_figure_100pct.png",
+  "metrics_file": "outputs/real_data_metrics_100pct.json"
+}

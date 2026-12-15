@@ -1,0 +1,225 @@
+{
+  "source": "StoreNet Irish Energy Community dataset, Figshare collection",
+  "collection_id": 6829134,
+  "collection_doi": "10.6084/m9.figshare.c.6829134.v1",
+  "retrieved_utc": "2026-12-06T13:48:21.860959+00:00",
+  "license": "CC0",
+  "records": [
+    {
+      "title": "Read me",
+      "path": "data/raw/storenet/source/README.md",
+      "status": "verified-existing"
+    },
+    {
+      "title": "data processing",
+      "path": "data/raw/storenet/source/data_processing.py",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H18_W",
+      "path": "data/raw/storenet/power/H18_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "Weather data",
+      "path": "data/raw/storenet/weather/weather.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H8_W",
+      "path": "data/raw/storenet/power/H8_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H5_W",
+      "path": "data/raw/storenet/power/H5_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H7_W",
+      "path": "data/raw/storenet/power/H7_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H3_W",
+      "path": "data/raw/storenet/power/H3_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H13_W",
+      "path": "data/raw/storenet/power/H13_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H19_W",
+      "path": "data/raw/storenet/power/H19_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H12_W",
+      "path": "data/raw/storenet/power/H12_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H14_W",
+      "path": "data/raw/storenet/power/H14_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H10_W",
+      "path": "data/raw/storenet/power/H10_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H1_W",
+      "path": "data/raw/storenet/power/H1_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H20_W",
+      "path": "data/raw/storenet/power/H20_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H6_W",
+      "path": "data/raw/storenet/power/H6_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H16_W",
+      "path": "data/raw/storenet/power/H16_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H2_W",
+      "path": "data/raw/storenet/power/H2_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H11_W",
+      "path": "data/raw/storenet/power/H11_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H9_W",
+      "path": "data/raw/storenet/power/H9_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H15_W",
+      "path": "data/raw/storenet/power/H15_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H4_W",
+      "path": "data/raw/storenet/power/H4_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H17_W",
+      "path": "data/raw/storenet/power/H17_W.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H20_Wh",
+      "path": "data/raw/storenet/energy/H20_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H8_Wh",
+      "path": "data/raw/storenet/energy/H8_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H4_Wh",
+      "path": "data/raw/storenet/energy/H4_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H10_Wh",
+      "path": "data/raw/storenet/energy/H10_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H15_Wh",
+      "path": "data/raw/storenet/energy/H15_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H3_Wh",
+      "path": "data/raw/storenet/energy/H3_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H11_Wh",
+      "path": "data/raw/storenet/energy/H11_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H2_Wh",
+      "path": "data/raw/storenet/energy/H2_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H6_Wh",
+      "path": "data/raw/storenet/energy/H6_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H16_Wh",
+      "path": "data/raw/storenet/energy/H16_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H1_Wh",
+      "path": "data/raw/storenet/energy/H1_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H5_Wh",
+      "path": "data/raw/storenet/energy/H5_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H7_Wh",
+      "path": "data/raw/storenet/energy/H7_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H12_Wh",
+      "path": "data/raw/storenet/energy/H12_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H18_Wh",
+      "path": "data/raw/storenet/energy/H18_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H19_Wh",
+      "path": "data/raw/storenet/energy/H19_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H17_Wh",
+      "path": "data/raw/storenet/energy/H17_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H14_Wh",
+      "path": "data/raw/storenet/energy/H14_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H9_Wh",
+      "path": "data/raw/storenet/energy/H9_Wh.csv",
+      "status": "verified-existing"
+    },
+    {
+      "title": "H13_Wh",
+      "path": "data/raw/storenet/energy/H13_Wh.csv",
+      "status": "downloaded"
+    }
+  ],
+  "errors": []
+}

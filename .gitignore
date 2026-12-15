@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Downloaded dataset files; keep the study checksum manifest tracked.
+data/raw/storenet/power/
+data/raw/storenet/energy/
+data/raw/storenet/weather/
+data/raw/storenet/source/
+data/raw/storenet/data_processing.py
+data/raw/storenet/processing-record.json
+data/raw/umass/
+
+# Proposal, background papers, and generated manuscript drafts.
+*.pptx
+Reference paper/
+research_paper*.docx
+src/run_demo.py
+src/create_research_paper.py
+
+# Synthetic demo and preliminary results are outside the publication study.
+outputs/demo_*
+outputs/metrics.json
+outputs/paper_figure.png
+outputs/real_data_metrics.json
+outputs/real_data_event_results.csv
+outputs/real_data_figure.png
+outputs/real_data_demo*.csv
